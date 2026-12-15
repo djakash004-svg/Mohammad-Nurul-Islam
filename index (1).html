@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b32">
+  <meta name="description" content="Mohammad Nurul Islam — Logistics & Event Operations Professional based in Dhaka, Bangladesh.">
+  <title>Mohammad Nurul Islam | Logistics & Event Operations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f5f7fb;--surface:#fff;--ink:#17233b;--muted:#63718a;--line:#e2e8f1;--blue:#3478c8;--blue2:#75a9e7;--nav:rgba(245,247,251,.88);--shadow:0 18px 55px rgba(20,39,72,.08)}
+    [data-theme=dark]{--bg:#0d1526;--surface:#141f34;--ink:#edf3ff;--muted:#a7b4ca;--line:#293750;--blue:#8abcf4;--blue2:#b2d3fa;--nav:rgba(13,21,38,.88);--shadow:0 18px 55px rgba(0,0,0,.22)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "DM Sans",sans-serif;transition:.2s}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 42px));margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:var(--nav);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 15px Manrope,sans-serif;letter-spacing:-.4px}.brand span{color:var(--blue)}.links{display:flex;align-items:center;gap:24px;color:var(--muted);font-size:13px}.links a:hover{color:var(--blue)}.actions{display:flex;gap:9px}.pill{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:30px;padding:9px 14px;font:600 12px "DM Sans";cursor:pointer}.pill.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+    .hero{padding:88px 0 78px;display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center}.eyebrow,.kicker{color:var(--blue);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:24px;height:2px;background:var(--blue);vertical-align:middle;margin-right:10px}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.16;margin:0 0 16px}h1{font-size:clamp(40px,6vw,68px);letter-spacing:-2.8px;margin:18px 0}.hero h1 span{color:var(--blue)}.lead{font-size:18px;color:var(--muted);max-width:620px}.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.heroBtns a{padding:12px 18px;border-radius:30px;background:var(--blue);color:#fff;font-size:13px;font-weight:700}.heroBtns a.secondary{background:var(--surface);border:1px solid var(--line);color:var(--ink)}.photoWrap{justify-self:end;width:min(310px,100%);aspect-ratio:4/5;padding:12px;border:1px solid var(--line);border-radius:28px;background:var(--surface);box-shadow:var(--shadow);transform:rotate(2deg)}.photo{width:100%;height:100%;object-fit:cover;border-radius:19px;background:linear-gradient(145deg,#dbe9f8,#f8fbff);display:flex;align-items:center;justify-content:center;color:#315b89;font:800 68px Manrope}.photo img{width:100%;height:100%;object-fit:cover;border-radius:19px}
+    .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}.fact{border-top:1px solid var(--line);padding-top:13px}.fact strong{display:block;font:700 13px Manrope}.fact span{color:var(--muted);font-size:12px}
+    .section{padding:70px 0;border-top:1px solid var(--line)}.sectionHead{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:34px}.sectionHead h2{font-size:clamp(28px,4vw,42px);letter-spacing:-1.5px;margin:9px 0 0}.sectionIntro{max-width:380px;color:var(--muted);font-size:14px;margin:0}
+    .aboutGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:38px}.aboutText{font-size:16px;color:var(--muted);margin:0}.chips{display:flex;gap:9px;flex-wrap:wrap}.chip{padding:8px 12px;border:1px solid var(--line);border-radius:30px;background:var(--surface);font-size:12px;color:var(--muted)}
+    .timeline{display:grid;gap:15px}.item,.panel,.project{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:var(--shadow)}.itemTop{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.item h3,.panel h3,.project h3{font-size:17px;margin:0 0 5px}.org{color:var(--blue);font-weight:700;font-size:13px}.date{color:var(--muted);font-size:12px}.item p,.project p{color:var(--muted);font-size:13px;margin:12px 0 0}.item ul{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:13px}.item li{padding:3px 0}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:15px}.project .num{font-size:10px;color:var(--blue);font-weight:700;letter-spacing:1.5px;margin-bottom:10px}.project{min-height:150px}
+    .edu{display:grid;grid-template-columns:1fr 1fr;gap:15px}.panel p{color:var(--muted);font-size:13px;margin:7px 0 0}.contact{background:#142541;color:#fff;border-radius:24px;padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact .kicker{color:#9fc9f7}.contact h2{font-size:clamp(28px,4vw,40px);margin:10px 0}.contact p{color:#c1cde0;font-size:14px}.contactDetails{display:grid;gap:12px;align-content:center;font-size:14px}.contactDetails a{color:#fff}.contactDetails a:hover{color:#9fc9f7}
+    footer{padding:26px 0;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.mobileMenu{display:none}
+    @media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding:62px 0;gap:30px}.photoWrap{justify-self:start;width:210px}.sectionHead,.aboutGrid,.contact{grid-template-columns:1fr;display:grid}.sectionHead{align-items:start}.facts{grid-template-columns:1fr 1fr 1fr}.grid2,.edu{grid-template-columns:1fr}.contact{padding:28px}.wrap{width:min(100% - 30px,1100px)}}
+    @media print{.nav,.heroBtns,.actions{display:none!important}body{background:#fff;color:#111}.section{break-inside:avoid;padding:24px 0}.hero{padding:25px 0}.item,.panel,.project{box-shadow:none}}
+  </style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin">
+  <a class="brand" href="#home">MOHAMMAD <span>NURUL ISLAM</span></a>
+  <nav class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#events">Events</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <div class="actions"><button class="pill" id="themeToggle" type="button">☾ Dark</button><button class="pill primary" onclick="window.print()" type="button">Download CV</button></div>
+</div></header>
+<main id="home">
+  <section class="wrap hero">
+    <div>
+      <div class="eyebrow">Professional CV · Dhaka, Bangladesh</div>
+      <h1>Mohammad<br><span>Nurul Islam</span></h1>
+      <p class="lead">Logistics &amp; Event Operations Professional</p>
+      <p style="color:var(--muted);max-width:620px">Highly organised and self-motivated professional with experience in event logistics, administration and production support. Skilled at coordinating resources, supporting teams and keeping demanding event operations on track.</p>
+      <div class="heroBtns"><a href="#contact">Get in touch</a><a class="secondary" href="#experience">View experience</a></div>
+      <div class="facts"><div class="fact"><strong>8+ years</strong><span>Current logistics role since 2018</span></div><div class="fact"><strong>Event operations</strong><span>Pageants, runway &amp; live events</span></div><div class="fact"><strong>BBA · HRM</strong><span>Stamford University · 2017</span></div></div>
+    </div>
+    <div class="photoWrap"><div class="photo"><img src="assets/profile.jpg" alt="Portrait of Mohammad Nurul Islam"></div></div>
+  </section>
+  <section class="section" id="about"><div class="wrap">
+    <div class="sectionHead"><div><div class="kicker">01 / Profile</div><h2>Organising people,<br>resources and operations.</h2></div><p class="sectionIntro">A hands-on approach to logistics, administration and event coordination, with a strong focus on teamwork and dependable delivery.</p></div>
+    <div class="aboutGrid"><p class="aboutText">I am a logistics and event operations professional with a Bachelor of Business Administration in Human Resources Management. My work includes coordinating supplies and procurement, supporting daily administration and grooming sessions, and working with supervisors and clients to meet event requirements. I also bring creative production experience from freelance DJ work and live entertainment at corporate and national events.</p>
+      <div><div class="kicker" style="margin-bottom:13px">Core competencies</div><div class="chips"><span class="chip">Event coordination</span><span class="chip">Logistics</span><span class="chip">Administration</span><span class="chip">Supply management</span><span class="chip">Procurement</span><span class="chip">Client assistance</span><span class="chip">Team collaboration</span><span class="chip">Deadline management</span><span class="chip">Video editing</span><span class="chip">Sound editing</span><span class="chip">MS Office</span></div></div>
+    </div>
+  </div></section>
+  <section class="section" id="experience"><div class="wrap">
+    <div class="sectionHead"><div><div class="kicker">02 / Career</div><h2>Professional experience</h2></div><p class="sectionIntro">Logistics and operational support across ongoing studio administration and event delivery.</p></div>
+    <div class="timeline"><article class="item"><div class="itemTop"><div><h3>Sr. Executive – Logistics</h3><div class="org">Azra Mahmood's Grooming and Casting Studio · Niketon, Dhaka</div></div><div class="date">January 2018 – Present</div></div><ul><li>Coordinate logistics and supplies for daily administration activities and grooming sessions.</li><li>Manage procurement and organisation of supplies required for company events.</li><li>Work closely with supervisors and clients to support smooth operational workflows and meet event requirements.</li></ul></article>
+    <article class="item"><div class="itemTop"><div><h3>Freelance Disc Jockey (DJ)</h3><div class="org">Corporate &amp; national events</div></div><div class="date">Freelance experience</div></div><p>Live music and entertainment production for corporate and national events, combining creative technical skills with on-site event support.</p></article></div>
+  </div></section>
+  <section class="section" id="events"><div class="wrap">
+    <div class="sectionHead"><div><div class="kicker">03 / Selected work</div><h2>Event &amp; production experience</h2></div><p class="sectionIntro">Selected pageants, televised productions and fashion runway events.</p></div>
+    <div class="grid2">
+      <article class="project"><div class="num">2019 · LOGISTICS &amp; ADMINISTRATION</div><h3>Miss Universe Bangladesh</h3><p>Crew member providing event logistics and administrative support for the national pageant.</p></article>
+      <article class="project"><div class="num">2018 · LOGISTICS</div><h3>LUX Channel i Superstar</h3><p>Organising team member coordinating logistical support for a nationally televised event.</p></article>
+      <article class="project"><div class="num">2018 · LOGISTICS &amp; ADMINISTRATION</div><h3>Zurhem Fall/Winter Runway Show</h3><p>Crew member supporting logistics and administration under the organising head.</p></article>
+      <article class="project"><div class="num">2018 · LOGISTICS &amp; ADMINISTRATION</div><h3>Cotton USA Runway</h3><p>Event logistics and on-site support for a fashion runway production.</p></article>
+      <article class="project"><div class="num">2017 · LOGISTICS</div><h3>Aarong Fashion Week</h3><p>Crew member assisting with event logistics and backstage support.</p></article>
+      <article class="project"><div class="num">FREELANCE · LIVE PRODUCTION</div><h3>Corporate &amp; national events</h3><p>DJ and entertainment production experience including Standard Chartered, HSBC annual events, Channel 9 launch, Veet Channel i Super Model, Grameenphone Internet Utshob, UNDP Annual Fest and Airtel United in Glory.</p></article>
+    </div>
+  </div></section>
+  <section class="section" id="education"><div class="wrap">
+    <div class="sectionHead"><div><div class="kicker">04 / Education &amp; toolkit</div><h2>Education and skills</h2></div></div>
+    <div class="edu">
+      <div class="panel"><h3>Bachelor of Business Administration (BBA)</h3><div class="org">Stamford University Bangladesh</div><p>Major: Human Resources Management · 2017 · CGPA 3.02</p></div>
+      <div class="panel"><h3>Higher Secondary Certificate (HSC)</h3><div class="org">Ideal College</div><p>Business Studies · 2006 · GPA 3.00</p></div>
+      <div class="panel"><h3>Secondary School Certificate (SSC)</h3><div class="org">New Model Multi Lateral High School</div><p>Business Studies · 2004 · GPA 2.94</p></div>
+      <div class="panel"><h3>Technical toolkit</h3><div class="chips"><span class="chip">Microsoft Office</span><span class="chip">Video editing</span><span class="chip">Sound editing</span><span class="chip">Computer hardware setup</span></div></div>
+    </div>
+  </div></section>
+  <section class="section" id="contact"><div class="wrap">
+    <div class="contact"><div><div class="kicker">05 / Contact</div><h2>Let’s work together.</h2><p>For professional opportunities and collaboration, please get in touch.</p></div><div class="contactDetails">
+      <a href="mailto:mohammadnurulislam04@gmail.com">✉ mohammadnurulislam04@gmail.com</a>
+      <a href="tel:+8801911499041">☎ +880 1911-4949041</a>
+      <a href="tel:+8801766019345">☎ +880 1766-019345</a>
+      <span>⌖ Dhaka, Bangladesh</span>
+    </div></div>
+  </div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Mohammad Nurul Islam</span><span>Logistics &amp; Event Operations · Dhaka, Bangladesh</span></footer>
+<script>
+  const root=document.documentElement, toggle=document.getElementById('themeToggle');
+  const saved=localStorage.getItem('cv-theme');
+  if(saved==='dark'){root.dataset.theme='dark';toggle.textContent='☀ Light'}
+  toggle.addEventListener('click',()=>{const dark=root.dataset.theme!=='dark';if(dark)root.dataset.theme='dark';else delete root.dataset.theme;localStorage.setItem('cv-theme',dark?'dark':'light');toggle.textContent=dark?'☀ Light':'☾ Dark'});
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
